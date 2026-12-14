@@ -14,7 +14,7 @@ A doctor appointment management application with a patient-facing website, an ad
 - Doctor avatar uploads through Cloudinary.
 - Separate frontend, dashboard, and backend applications.
 
-## Technology stack
+## TECHNOLOGY STACK
 
 | Area | Technologies |
 | --- | --- |
