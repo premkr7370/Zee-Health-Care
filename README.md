@@ -4,7 +4,7 @@
 
 A doctor appointment management application with a patient-facing website, an administrator dashboard, and a REST API. Patients can register, browse doctors, request appointments, and send messages. Administrators can manage appointments and doctors, add administrators, and review submitted messages.
 
-## Features
+## FEATURES
 
 - Patient registration and login with cookie-based authentication.
 - Doctor directory and appointment request form.
